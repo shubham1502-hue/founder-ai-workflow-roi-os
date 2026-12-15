@@ -179,79 +179,19 @@ Non-technical path:
 - Run one command
 - Read one memo
 
-## Standalone or integrated
+## Operating context and decision handoff
 
-Standalone:
-Use this repo by itself if you only need to decide which workflows to automate, hire for, outsource, or keep manual. Fork it, replace the sample input, run the workflow or copy the templates, and use the main output in your next founder review.
+This model runs independently. Start with the workflow inventory, document time and cash assumptions, and review the resulting ROI memo, scorecard and implementation backlog with the workflow owner.
 
-Integrated:
-Use this repo with the Founder OS ecosystem if you want to connect it to adjacent operating workflows.
+Use the results in the team's operating review. If hiring is preferred, define the role and approval criteria before starting recruitment. If automation is preferred, identify the required controls and pilot success criteria before committing expenditure. No external operating toolkit is required.
 
-- Use when GTM, sales, onboarding, support, finance, reporting, or weekly review work becomes repetitive or ops-heavy.
-- Feed AI leverage priorities into [founder-weekly-operating-review-agent](https://github.com/shubham1502-hue/founder-weekly-operating-review-agent).
-- Use after [founder-customer-onboarding-os](https://github.com/shubham1502-hue/founder-customer-onboarding-os) if onboarding summaries, SLA alerts, training reminders, or activation reporting need automation decisions.
-- Use after [founder-retention-expansion-os](https://github.com/shubham1502-hue/founder-retention-expansion-os) if renewal alerts, expansion scoring, churn driver tagging, customer proof workflows, support summaries, or executive touch reminders need automation decisions.
-- Use after [founder-product-feedback-roadmap-os](https://github.com/shubham1502-hue/founder-product-feedback-roadmap-os) if feedback tagging, product signal summaries, roadmap reporting, customer interview synthesis, support issue routing, or roadmap update workflows need automation decisions.
-- Use after [founder-led-sales-call-os](https://github.com/shubham1502-hue/founder-led-sales-call-os) if call summaries, CRM updates, or objection tagging become repetitive.
-- Use before [founder-hiring-talent-pipeline-os](https://github.com/shubham1502-hue/founder-hiring-talent-pipeline-os) when a workflow should become headcount instead of automation, outsourcing, or manual ownership.
+Related public case studies:
 
-## Lifecycle handoff
+- [Revenue Engine](https://github.com/shubham1502-hue/founder-os-revenue-engine) for funnel economics and commercial bottlenecks.
+- [Customer Onboarding](https://github.com/shubham1502-hue/founder-customer-onboarding-os) for implementation and activation workflows.
+- [Operations KPI](https://github.com/shubham1502-hue/operations-kpi-automation) for exception prioritization.
 
-Before:
-
-- [founder-os](https://github.com/shubham1502-hue/founder-os) for choosing the first operating module.
-- A workflow inventory from any function.
-- Pain signals from GTM, sales, onboarding, support, finance, or reporting.
-
-This repo produces:
-
-- AI ROI memo
-- ROI scorecard
-- Hire-vs-automate decisions
-- AI implementation backlog
-- Operating policy
-
-After:
-
-- [founder-weekly-operating-review-agent](https://github.com/shubham1502-hue/founder-weekly-operating-review-agent) for prioritizing AI work in the weekly review.
-- [founder-hiring-talent-pipeline-os](https://github.com/shubham1502-hue/founder-hiring-talent-pipeline-os) when the decision is to hire.
-- The relevant workflow owner for implementation, hiring, outsourcing, or manual documentation.
-
-## Hiring decision handoff
-
-Founder AI Workflow ROI OS helps decide whether a workflow should be automated, hired for, outsourced, or kept manual. If the decision is to hire, use [Founder Hiring Talent Pipeline OS](https://github.com/shubham1502-hue/founder-hiring-talent-pipeline-os) to define the role, score candidates, structure interviews, recommend trial projects, run reference checks, and create founder-ready hiring decisions.
-
-## Where this fits in the Founder OS
-
-Use `founder-ai-workflow-roi-os` to decide where AI should create leverage across the company.
-
-- Use `founder-weekly-operating-review-agent` to roll AI leverage work into the weekly operating review.
-- Use `founder-os-revenue-engine` to connect automation work to revenue bottlenecks.
-- Use `founder-led-sales-call-os` for post-call sales intelligence.
-- Use `ai-gtm-command-center` for pre-call GTM workflows.
-- Use [founder-customer-onboarding-os](https://github.com/shubham1502-hue/founder-customer-onboarding-os) to track post-sale onboarding health, activation risk, owner gaps, and founder attention accounts.
-- Use [founder-retention-expansion-os](https://github.com/shubham1502-hue/founder-retention-expansion-os) to track post-activation health, renewal risk, expansion readiness, churn drivers, and customer proof opportunities.
-- Use [founder-product-feedback-roadmap-os](https://github.com/shubham1502-hue/founder-product-feedback-roadmap-os) to turn customer signals into roadmap decisions.
-- Use [founder-hiring-talent-pipeline-os](https://github.com/shubham1502-hue/founder-hiring-talent-pipeline-os) when a workflow ROI decision becomes a hiring decision.
-- Use `founder-os` as the umbrella operating system.
-
-Related repos:
-
-- [founder-os](https://github.com/shubham1502-hue/founder-os)
-- [founder-customer-onboarding-os](https://github.com/shubham1502-hue/founder-customer-onboarding-os)
-- [founder-retention-expansion-os](https://github.com/shubham1502-hue/founder-retention-expansion-os)
-- [founder-product-feedback-roadmap-os](https://github.com/shubham1502-hue/founder-product-feedback-roadmap-os)
-- [founder-hiring-talent-pipeline-os](https://github.com/shubham1502-hue/founder-hiring-talent-pipeline-os)
-- [founder-weekly-operating-review-agent](https://github.com/shubham1502-hue/founder-weekly-operating-review-agent)
-- [founder-os-revenue-engine](https://github.com/shubham1502-hue/founder-os-revenue-engine)
-- [founder-led-sales-call-os](https://github.com/shubham1502-hue/founder-led-sales-call-os)
-- [ai-gtm-command-center](https://github.com/shubham1502-hue/ai-gtm-command-center)
-
-If onboarding work becomes repetitive or ops-heavy, use Founder AI Workflow ROI OS to decide whether onboarding summaries, SLA alerts, CRM updates, support tagging, training reminders, or activation reporting should be automated, piloted, hired for, outsourced, or kept manual. Use [Founder Customer Onboarding OS](https://github.com/shubham1502-hue/founder-customer-onboarding-os) as the source workflow when the problem is post-sale onboarding and activation.
-
-If retention work becomes repetitive or ops-heavy, use Founder AI Workflow ROI OS to decide whether renewal alerts, expansion scoring, churn driver tagging, customer proof workflows, support summaries, or executive touch reminders should be automated, piloted, hired for, outsourced, or kept manual. Use [Founder Retention Expansion OS](https://github.com/shubham1502-hue/founder-retention-expansion-os) as the source workflow when the problem is post-activation retention, renewal, expansion, or customer proof.
-
-If product operations become repetitive or ops-heavy, use Founder AI Workflow ROI OS to decide whether feedback tagging, product signal summaries, roadmap reporting, customer interview synthesis, support issue routing, or roadmap update workflows should be automated, piloted, hired for, outsourced, or kept manual. Use [Founder Product Feedback Roadmap OS](https://github.com/shubham1502-hue/founder-product-feedback-roadmap-os) as the source workflow when the problem is customer-signal-to-roadmap prioritization.
+These are complementary independent examples, not integrated production systems.
 
 ## Input format
 
